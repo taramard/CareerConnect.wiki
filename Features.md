@@ -36,14 +36,14 @@ User stories are in [`Documentation/User_Stories.txt`](https://github.com/tarama
 
 | Feature | Story |
 |---|---|
-| In-app notifications and reminders | [US-21] |
-| Dashboards with application metrics | [US-19] |
+| In-app notifications and reminders | US-21 |
+| Dashboards with application metrics | US-19 |
 
 ## AI features
 
 | Feature | Story |
 |---|---|
 | AI resume feedback | US-10 |
-| AI job recommendations | [US-27] |
+| AI job recommendations | US-27 |
 
 Details in [[AI Features]].
