@@ -19,10 +19,10 @@ CareerConnect is a web platform for job seekers and recruiters. Job seekers buil
 | Member | GitHub |
 |---|---|
 | Tara Mardasi | @taramard |
-| Amreen Ashraf | |
+| Amreen Ashraf | @|
 | Donya Yahyapoor | |
 | Elsa Lauzon | |
-| Adila Bugra | |
+| Adila Bugra | @Adila-B |
 
 ## Quick links
 
