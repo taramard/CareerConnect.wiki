@@ -31,20 +31,19 @@ User stories are in [`Documentation/User_Stories.txt`](https://github.com/tarama
 | Review and filter applicants | US-13 |
 | Change candidate status | US-13 |
 | Browse candidates, keyword search in resumes, privacy toggle and contact requests | US-11 |
-| Invite candidates to apply | [US-xx] |
 
 ## Notifications and analytics
 
 | Feature | Story |
 |---|---|
-| In-app notifications and reminders | [US-xx] |
-| Dashboards with application metrics | [US-xx] |
+| In-app notifications and reminders | [US-21] |
+| Dashboards with application metrics | [US-19] |
 
 ## AI features
 
 | Feature | Story |
 |---|---|
 | AI resume feedback | US-10 |
-| AI job recommendations | [US-xx] |
+| AI job recommendations | [US-27] |
 
 Details in [[AI Features]].
